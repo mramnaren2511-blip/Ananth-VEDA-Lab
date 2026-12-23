@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>V.E.D.A. Lab — Free B.Tech Engineering Labs | Ananth E Tech</title>
+  <meta name="description" content="Free offline browser labs for B.Tech ECE, EEE, CSE, Mechanical, and Aerospace: K-Map, Bode, DC/AC mesh, C struct padding, beam bending, and rocket delta-v.">
+  <meta name="author" content="Mane Ram Naren, Ananth E Tech">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/">
+  <!-- GOOGLE_SITE_VERIFICATION: paste Google Search Console <meta name="google-site-verification" content="..."> here if using HTML-tag method -->
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="V.E.D.A. Lab — Virtual Engineering Design &amp; Analysis">
+  <meta property="og:title" content="V.E.D.A. Lab — Free B.Tech Engineering Labs | Ananth E Tech">
+  <meta property="og:description" content="Free offline browser labs for B.Tech ECE, EEE, CSE, Mechanical, and Aerospace: K-Map, Bode, DC/AC mesh, C struct padding, beam bending, and rocket delta-v.">
+  <meta property="og:url" content="https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/">
+  <meta property="og:image" content="https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/assets/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="V.E.D.A. Lab — Free Offline Browser Labs for B.Tech Engineering by Ananth E Tech and Mane Ram Naren">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="V.E.D.A. Lab — Free B.Tech Engineering Labs | Ananth E Tech">
+  <meta name="twitter:description" content="Free offline browser labs for B.Tech ECE, EEE, CSE, Mechanical, and Aerospace by Mane Ram Naren at Ananth E Tech.">
+  <meta name="twitter:image" content="https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/assets/og-preview.png">
+  <meta name="twitter:image:alt" content="V.E.D.A. Lab — Free Offline Browser Labs for B.Tech Engineering by Ananth E Tech">
+
+  <meta name="theme-color" content="#f3f6f9">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+  <script>if(location.protocol!=='file:'){var m=document.createElement('link');m.rel='manifest';m.href='./site.webmanifest';document.head.appendChild(m);}</script>
+  <link rel="author" href="./humans.txt">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <script>try{var t=JSON.parse(localStorage.getItem('ananth_btech_theme_v4'));if(t==='dark')document.documentElement.classList.add('dark');else if(t&&t!=='light')localStorage.setItem('ananth_btech_theme_v4',JSON.stringify('light'))}catch(e){}</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#organization",
+        "name": "Ananth E Tech",
+        "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/",
+        "email": "ananthetech@gmail.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/assets/apple-touch-icon.png",
+          "width": 180,
+          "height": 180
+        },
+        "founder": {
+          "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#founder"
+        },
+        "sameAs": [
+          "https://github.com/mramnaren2511-blip",
+          "https://mramnaren2511-blip.github.io/Ananth-BTech-Roadmap/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#founder",
+        "name": "Mane Ram Naren",
+        "jobTitle": "Founder",
+        "email": "ananthetech@gmail.com",
+        "worksFor": {
+          "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#organization"
+        },
+        "sameAs": [
+          "https://github.com/mramnaren2511-blip"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#website",
+        "name": "V.E.D.A. Lab — Virtual Engineering Design & Analysis",
+        "alternateName": "V.E.D.A. Lab",
+        "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/",
+        "inLanguage": "en-IN",
+        "publisher": {
+          "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#organization"
+        },
+        "author": {
+          "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#founder"
+        },
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Ananth B.Tech Hub",
+          "url": "https://mramnaren2511-blip.github.io/Ananth-BTech-Roadmap/"
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#webapp",
+        "name": "V.E.D.A. Lab (Virtual Engineering Design & Analysis)",
+        "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/",
+        "description": "Free, offline-ready browser engineering labs for B.Tech students across ECE, EEE, CSE, Mechanical, and Aerospace.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any (Web Browser)",
+        "inLanguage": "en-IN",
+        "isAccessibleForFree": true,
+        "dateModified": "2026-12-23",
+        "image": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/assets/og-preview.png",
+        "codeRepository": "https://github.com/mramnaren2511-blip/Ananth-VEDA-Lab",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        },
+        "creator": {
+          "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#founder"
+        },
+        "publisher": {
+          "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#organization"
+        },
+        "featureList": [
+          "Logic gates and truth tables (AND, OR, XOR, NAND, NOR, XNOR, NOT)",
+          "8-bit register and bitwise operations visualizer",
+          "IEC 60062 4-band resistor colour code and Ohm's law wattage calculator",
+          "Karnaugh map (K-map) minimizer for 2, 3, and 4 variables",
+          "RC and RLC Bode magnitude plot and step response simulator",
+          "2-loop DC mesh and AC series RLC impedance solver",
+          "C/C++ 32-bit, 64-bit, and packed struct padding and alignment inspector",
+          "Euler-Bernoulli beam bending SFD, BMD, deflection, and safety factor solver",
+          "Tsiolkovsky rocket delta-v and ISO 2533 ISA aerodynamics calculator",
+          "Custom formula plotter, parameter sweep, numerical integrator, and CSV exporter"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#benches",
+        "name": "V.E.D.A. Lab Engineering Benches",
+        "numberOfItems": 10,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Logic gates and truth tables",
+            "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html?bench=logic-gates",
+            "description": "Test AND, OR, XOR, NAND, NOR, XNOR, and NOT gates with live wire states and a highlighted truth table."
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "8-bit register and bitwise ops",
+            "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html?bench=bitwise-register",
+            "description": "Flip individual bits, run shifts and masks (A & B, A | B, A ^ B), and read binary, hex, unsigned, and signed values together."
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Resistor colour code and Ohm's law",
+            "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html?bench=resistor-ohm",
+            "description": "Decode 4-band resistor colours both ways, compute current and power, and check wattage ratings from 1/4 W to 2 W."
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Karnaugh map (K-map) minimizer",
+            "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html?bench=kmap-solver",
+            "description": "Click 2, 3, or 4-variable K-map cells (0, 1, or don't-care X) to find the minimal Sum-of-Products expression."
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "RC and RLC Bode + step response",
+            "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html?bench=rc-rlc-bode",
+            "description": "Plot log-frequency Bode magnitude and time-domain step response with cutoff frequency, damping ratio, and Q-factor."
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "DC mesh and AC impedance solver",
+            "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html?bench=circuit-network",
+            "description": "Solve 2-loop DC networks for node voltage, branch currents, and power, or inspect AC series RLC impedance and power factor."
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "C/C++ struct padding and alignment",
+            "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html?bench=memory-struct",
+            "description": "Inspect byte-by-byte struct alignment, internal and tail padding across 32-bit, 64-bit, and packed layouts, and sort fields to save bytes."
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Beam bending: SFD, BMD and deflection",
+            "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html?bench=beam-bending",
+            "description": "Compute shear force, bending moment, deflection, outer-fiber stress, and safety factor for simply supported and cantilever beams."
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Rocket delta-v and ISA aerodynamics",
+            "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html?bench=rocket-aero",
+            "description": "Calculate Tsiolkovsky delta-v, mass ratio, liftoff TWR, and burn time, or check ISA air density, Mach number, lift, and drag."
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "Custom formula and parameter sweep",
+            "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html?bench=custom-sandbox",
+            "description": "Plot your own f(x; a, b, c) equations with live parameter sliders, numerical integration, and CSV export."
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="./index.html" class="brand-link">
+        <img src="./favicon.png" alt="V.E.D.A. Lab icon" width="34" height="34">
+        <span class="brand-name">V.E.D.A. Lab<small>by Ananth E Tech</small></span>
+      </a>
+      <nav class="nav-links" id="mainNav" aria-label="Main">
+        <a href="./index.html" class="nav-link active" aria-current="page">All Labs</a>
+        <a href="./workbench.html?bench=logic-gates" class="nav-link">Workbench</a>
+        <a href="./workbench.html?bench=custom-sandbox" class="nav-link">Formula Sandbox</a>
+        <a href="https://mramnaren2511-blip.github.io/Ananth-BTech-Roadmap/" class="nav-link nav-return">← Ananth B.Tech Hub</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="quickJumpBtn" type="button" class="icon-btn" aria-label="Search labs"><span class="label">Search</span><span class="kbd-hint">/</span></button>
+        <button id="backupBtn" type="button" class="icon-btn"><span class="label">Backup</span></button>
+        <button id="themeToggleBtn" type="button" class="icon-btn">Dark</button>
+        <button id="menuBtn" type="button" class="icon-btn menu-btn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <div class="page-head-row">
+          <div>
+            <h1>V.E.D.A. Lab</h1>
+            <p class="section-desc">Interactive browser labs for ECE, EEE, CSE, Mechanical, and Aerospace. Free, offline-ready, and no login required.</p>
+          </div>
+          <div class="filter-row">
+            <a href="./workbench.html?bench=logic-gates" class="btn-primary">Open Workbench</a>
+            <a href="./workbench.html?bench=custom-sandbox" class="btn-outline">Formula Sandbox</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="directory-section">
+      <div class="container">
+        <div class="dir-toolbar">
+          <div id="branchFilterRow" class="filter-row" role="group" aria-label="Filter labs by branch"></div>
+          <div class="dir-search-wrap">
+            <label for="dirFilterInput" class="sr-only">Filter labs</label>
+            <input id="dirFilterInput" type="search" class="input" placeholder="Filter labs (e.g. k-map, bode, struct, beam)">
+            <span class="kbd-hint dir-search-kbd">/</span>
+          </div>
+        </div>
+        <div id="directoryRoot">
+          <div class="level-block">
+            <div class="level-head">
+              <h2>Foundations</h2>
+              <span class="level-meta">3 labs</span>
+            </div>
+            <div class="bench-grid">
+              <a class="bench-card" href="./workbench.html?bench=logic-gates">
+                <div class="bench-card-top"><span class="branch-tag" data-branch="ECE">ECE</span><span class="bench-num">Lab 01</span></div>
+                <h3>Logic gates and truth tables</h3>
+                <p>Test AND, OR, XOR, NAND, NOR, XNOR, and NOT gates with live wire states and a highlighted truth table.</p>
+                <div class="bench-card-foot"><span>Open lab</span><span aria-hidden="true">→</span></div>
+              </a>
+              <a class="bench-card" href="./workbench.html?bench=bitwise-register">
+                <div class="bench-card-top"><span class="branch-tag" data-branch="CSE">CSE</span><span class="bench-num">Lab 02</span></div>
+                <h3>8-bit register and bitwise ops</h3>
+                <p>Flip individual bits, run shifts and masks (A &amp; B, A | B, A ^ B), and read binary, hex, unsigned, and signed values together.</p>
+                <div class="bench-card-foot"><span>Open lab</span><span aria-hidden="true">→</span></div>
+              </a>
+              <a class="bench-card" href="./workbench.html?bench=resistor-ohm">
+                <div class="bench-card-top"><span class="branch-tag" data-branch="EEE">EEE</span><span class="bench-num">Lab 03</span></div>
+                <h3>Resistor colour code and Ohm’s law</h3>
+                <p>Decode 4-band resistor colours both ways, compute current and power, and check wattage ratings from ¼ W to 2 W.</p>
+                <div class="bench-card-foot"><span>Open lab</span><span aria-hidden="true">→</span></div>
+              </a>
+            </div>
+          </div>
+
+          <div class="level-block">
+            <div class="level-head">
+              <h2>Core engineering labs</h2>
+              <span class="level-meta">6 labs</span>
+            </div>
+            <div class="bench-grid">
+              <a class="bench-card" href="./workbench.html?bench=kmap-solver">
+                <div class="bench-card-top"><span class="branch-tag" data-branch="ECE">ECE</span><span class="bench-num">Lab 04</span></div>
+                <h3>Karnaugh map (K-map) minimizer</h3>
+                <p>Click 2, 3, or 4-variable K-map cells (0, 1, or don’t-care X) to find the minimal Sum-of-Products expression.</p>
+                <div class="bench-card-foot"><span>Open lab</span><span aria-hidden="true">→</span></div>
+              </a>
+              <a class="bench-card" href="./workbench.html?bench=rc-rlc-bode">
+                <div class="bench-card-top"><span class="branch-tag" data-branch="ECE">ECE</span><span class="bench-num">Lab 05</span></div>
+                <h3>RC and RLC Bode + step response</h3>
+                <p>Plot log-frequency Bode magnitude and time-domain step response with cutoff frequency, damping ratio ζ, and Q-factor.</p>
+                <div class="bench-card-foot"><span>Open lab</span><span aria-hidden="true">→</span></div>
+              </a>
+              <a class="bench-card" href="./workbench.html?bench=circuit-network">
+                <div class="bench-card-top"><span class="branch-tag" data-branch="EEE">EEE</span><span class="bench-num">Lab 06</span></div>
+                <h3>DC mesh and AC impedance solver</h3>
+                <p>Solve 2-loop DC networks for node voltage, branch currents, and power, or inspect AC series RLC impedance and power factor.</p>
+                <div class="bench-card-foot"><span>Open lab</span><span aria-hidden="true">→</span></div>
+              </a>
+              <a class="bench-card" href="./workbench.html?bench=memory-struct">
+                <div class="bench-card-top"><span class="branch-tag" data-branch="CSE">CSE</span><span class="bench-num">Lab 07</span></div>
+                <h3>C/C++ struct padding and alignment</h3>
+                <p>Inspect byte-by-byte struct alignment, internal and tail padding across 32-bit, 64-bit, and packed layouts, and sort fields to save bytes.</p>
+                <div class="bench-card-foot"><span>Open lab</span><span aria-hidden="true">→</span></div>
+              </a>
+              <a class="bench-card" href="./workbench.html?bench=beam-bending">
+                <div class="bench-card-top"><span class="branch-tag" data-branch="ME">ME</span><span class="bench-num">Lab 08</span></div>
+                <h3>Beam bending: SFD, BMD and deflection</h3>
+                <p>Compute shear force, bending moment, deflection, outer-fiber stress, and safety factor for simply supported and cantilever beams.</p>
+                <div class="bench-card-foot"><span>Open lab</span><span aria-hidden="true">→</span></div>
+              </a>
+              <a class="bench-card" href="./workbench.html?bench=rocket-aero">
+                <div class="bench-card-top"><span class="branch-tag" data-branch="AERO">AERO</span><span class="bench-num">Lab 09</span></div>
+                <h3>Rocket Δv and ISA aerodynamics</h3>
+                <p>Calculate Tsiolkovsky Δv, mass ratio, liftoff TWR, and burn time, or check ISA air density, Mach number, lift, and drag.</p>
+                <div class="bench-card-foot"><span>Open lab</span><span aria-hidden="true">→</span></div>
+              </a>
+            </div>
+          </div>
+
+          <div class="level-block">
+            <div class="level-head">
+              <h2>Open formula sandbox</h2>
+              <span class="level-meta">1 lab</span>
+            </div>
+            <div class="bench-grid">
+              <a class="bench-card" href="./workbench.html?bench=custom-sandbox">
+                <div class="bench-card-top"><span class="branch-tag" data-branch="ALL">ALL</span><span class="bench-num">Lab 10</span></div>
+                <h3>Custom formula and parameter sweep</h3>
+                <p>Plot your own f(x; a, b, c) equations with live parameter sliders, numerical integration, and CSV export.</p>
+                <div class="bench-card-foot"><span>Open lab</span><span aria-hidden="true">→</span></div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>V.E.D.A. Lab</strong>
+        <p>Free browser labs for B.Tech students. Built by Mane Ram Naren at Ananth E Tech.</p>
+      </div>
+      <nav class="filter-row" aria-label="Footer">
+        <a href="./index.html" class="nav-link">All Labs</a>
+        <a href="./workbench.html?bench=logic-gates" class="nav-link">Workbench</a>
+        <a href="https://mramnaren2511-blip.github.io/Ananth-BTech-Roadmap/" class="nav-link">← Ananth B.Tech Hub</a>
+        <a href="https://github.com/mramnaren2511-blip/Ananth-VEDA-Lab" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub ↗</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Quick Jump Modal -->
+  <div id="quickJumpModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="qjTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="qjTitle">Quick Jump</h2>
+        <button id="qjCloseBtn" type="button" class="btn-outline btn-xs">Esc</button>
+      </div>
+      <div class="modal-body">
+        <label for="qjInput" class="sr-only">Search labs</label>
+        <input id="qjInput" type="search" class="input" placeholder="Type a lab name, branch, or topic...">
+        <ul id="qjList" class="qj-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Backup / Restore Modal -->
+  <div id="backupModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="backupTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="backupTitle">Local Notes &amp; State Backup</h2>
+        <button id="backupCloseBtn" type="button" class="btn-outline btn-xs">Close</button>
+      </div>
+      <div class="modal-body">
+        <p class="hint" style="margin-bottom:14px;">All notes and lab settings stay on your device. Export a JSON backup anytime, or import a V.E.D.A. or Ananth B.Tech Hub backup to restore your notes.</p>
+        <div class="filter-row">
+          <button id="exportBackupBtn" type="button" class="btn-primary btn-sm">Export Backup (.json)</button>
+          <label class="btn-outline btn-sm" style="cursor:pointer;">
+            Import Backup (.json)
+            <input id="importBackupFile" type="file" accept=".json,application/json" class="sr-only">
+          </label>
+        </div>
+        <div id="backupStatus" class="status-msg hidden" role="status"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/registry.js" defer></script>
+  <script src="./js/backup.js" defer></script>
+  <script src="./js/shell.js" defer></script>
+  <script src="./js/directory.js" defer></script>
+  <script src="./js/analytics.js" defer></script>
+</body>
+</html>

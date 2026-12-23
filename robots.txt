@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/sitemap.xml

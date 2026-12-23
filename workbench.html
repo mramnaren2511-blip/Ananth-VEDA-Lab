@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Workbench | V.E.D.A. Lab by Ananth E Tech</title>
+  <meta name="description" content="Run interactive B.Tech labs in your browser: logic gates, K-Map, RC/RLC Bode, DC/AC mesh, C struct padding, beam bending, and rocket delta-v. By Ananth E Tech.">
+  <meta name="author" content="Mane Ram Naren, Ananth E Tech">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link id="canonicalLink" rel="canonical" href="https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="V.E.D.A. Lab — Virtual Engineering Design &amp; Analysis">
+  <meta property="og:title" content="Engineering Workbench | V.E.D.A. Lab by Ananth E Tech">
+  <meta property="og:description" content="Run interactive B.Tech labs in your browser: logic gates, K-Map, RC/RLC Bode, DC/AC mesh, C struct padding, beam bending, and rocket delta-v. By Ananth E Tech.">
+  <meta property="og:url" content="https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html">
+  <meta property="og:image" content="https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/assets/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="V.E.D.A. Lab — Free Offline Browser Labs for B.Tech Engineering by Ananth E Tech">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Engineering Workbench | V.E.D.A. Lab by Ananth E Tech">
+  <meta name="twitter:description" content="Interactive browser engineering labs for B.Tech students by Mane Ram Naren at Ananth E Tech.">
+  <meta name="twitter:image" content="https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/assets/og-preview.png">
+  <meta name="twitter:image:alt" content="V.E.D.A. Lab — Free Offline Browser Labs for B.Tech Engineering by Ananth E Tech">
+
+  <meta name="theme-color" content="#f3f6f9">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+  <script>if(location.protocol!=='file:'){var m=document.createElement('link');m.rel='manifest';m.href='./site.webmanifest';document.head.appendChild(m);}</script>
+  <link rel="author" href="./humans.txt">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/workbench.css">
+  <script>try{var t=JSON.parse(localStorage.getItem('ananth_btech_theme_v4'));if(t==='dark')document.documentElement.classList.add('dark');else if(t&&t!=='light')localStorage.setItem('ananth_btech_theme_v4',JSON.stringify('light'))}catch(e){}</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html#webpage",
+        "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html",
+        "name": "Engineering Workbench | V.E.D.A. Lab by Ananth E Tech",
+        "description": "Interactive browser engineering workbench for ECE, EEE, CSE, Mechanical, and Aerospace B.Tech students.",
+        "inLanguage": "en-IN",
+        "isPartOf": {
+          "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#website"
+        },
+        "breadcrumb": {
+          "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html#breadcrumb"
+        },
+        "author": {
+          "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#founder"
+        },
+        "publisher": {
+          "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#organization"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ananth B.Tech Hub",
+            "item": "https://mramnaren2511-blip.github.io/Ananth-BTech-Roadmap/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "V.E.D.A. Lab",
+            "item": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Workbench",
+            "item": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/workbench.html"
+          }
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#organization",
+        "name": "Ananth E Tech",
+        "url": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/",
+        "email": "ananthetech@gmail.com",
+        "founder": {
+          "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#founder"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#founder",
+        "name": "Mane Ram Naren",
+        "jobTitle": "Founder",
+        "worksFor": {
+          "@id": "https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/#organization"
+        },
+        "sameAs": [
+          "https://github.com/mramnaren2511-blip"
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="./index.html" class="brand-link">
+        <img src="./favicon.png" alt="V.E.D.A. Lab icon" width="34" height="34">
+        <span class="brand-name">V.E.D.A. Lab<small>by Ananth E Tech</small></span>
+      </a>
+      <nav class="nav-links" id="mainNav" aria-label="Main">
+        <a href="./index.html" class="nav-link">All Labs</a>
+        <a href="./workbench.html" class="nav-link active" aria-current="page">Workbench</a>
+        <a href="./workbench.html?bench=custom-sandbox" class="nav-link">Formula Sandbox</a>
+        <a href="https://mramnaren2511-blip.github.io/Ananth-BTech-Roadmap/" class="nav-link nav-return">← Ananth B.Tech Hub</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="quickJumpBtn" type="button" class="icon-btn" aria-label="Search labs"><span class="label">Search</span><span class="kbd-hint">/</span></button>
+        <button id="backupBtn" type="button" class="icon-btn"><span class="label">Backup</span></button>
+        <button id="themeToggleBtn" type="button" class="icon-btn">Dark</button>
+        <button id="menuBtn" type="button" class="icon-btn menu-btn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <div class="wb-bar">
+          <div class="wb-crumb">
+            <a href="./index.html" class="btn-outline btn-xs">← All Labs</a>
+            <span id="wbBranchBadge" class="branch-tag" data-branch="ECE">ECE</span>
+            <span id="wbBenchNum" class="bench-num">Lab 01</span>
+          </div>
+          <label for="wbSwitcher" class="sr-only">Switch engineering lab</label>
+          <select id="wbSwitcher" class="select wb-bench-select"></select>
+        </div>
+        <h1 id="wbTitle">Engineering Workbench</h1>
+        <p id="wbDesc" class="section-desc">Select any B.Tech engineering lab above to run interactive simulations offline in your browser.</p>
+      </div>
+    </section>
+
+    <section class="wb-section">
+      <div class="container">
+        <div id="benchMount"></div>
+
+        <div class="explain-strip" aria-live="polite">
+          <span class="explain-badge">What happened</span>
+          <span id="wbExplainText">Adjust any control to see live results.</span>
+        </div>
+
+        <div class="notes-drawer">
+          <button id="labNotesToggle" type="button" class="notes-toggle" aria-expanded="false" aria-controls="labNotesBody">
+            <span>Your notes for <span id="notesLabName">this lab</span></span>
+            <span id="notesChevron" class="notes-chev">Open notes</span>
+          </button>
+          <div id="labNotesBody" class="notes-body hidden">
+            <label for="labNotesArea" class="sr-only">Notes for this lab</label>
+            <textarea id="labNotesArea" rows="5" class="textarea" placeholder="Record observations, calculated values, truth tables, or design checks..."></textarea>
+            <div class="notes-foot">
+              <span class="hint">Notes save locally on this device as you type, separately for each lab.</span>
+              <button id="downloadNotesBtn" type="button" class="btn-outline btn-sm">Download notes (.txt)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>V.E.D.A. Lab</strong>
+        <p>Free browser labs for B.Tech students. Built by Mane Ram Naren at Ananth E Tech.</p>
+      </div>
+      <nav class="filter-row" aria-label="Footer">
+        <a href="./index.html" class="nav-link">All Labs</a>
+        <a href="./workbench.html?bench=logic-gates" class="nav-link">Workbench</a>
+        <a href="https://mramnaren2511-blip.github.io/Ananth-BTech-Roadmap/" class="nav-link">← Ananth B.Tech Hub</a>
+        <a href="https://github.com/mramnaren2511-blip/Ananth-VEDA-Lab" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub ↗</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Quick Jump Modal -->
+  <div id="quickJumpModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="qjTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="qjTitle">Quick Jump</h2>
+        <button id="qjCloseBtn" type="button" class="btn-outline btn-xs">Esc</button>
+      </div>
+      <div class="modal-body">
+        <label for="qjInput" class="sr-only">Search labs</label>
+        <input id="qjInput" type="search" class="input" placeholder="Type a lab name, branch, or topic...">
+        <ul id="qjList" class="qj-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Backup / Restore Modal -->
+  <div id="backupModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="backupTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="backupTitle">Local Notes &amp; State Backup</h2>
+        <button id="backupCloseBtn" type="button" class="btn-outline btn-xs">Close</button>
+      </div>
+      <div class="modal-body">
+        <p class="hint" style="margin-bottom:14px;">All notes and lab settings stay on your device. Export a JSON backup anytime, or import a V.E.D.A. or Ananth B.Tech Hub backup to restore your notes.</p>
+        <div class="filter-row">
+          <button id="exportBackupBtn" type="button" class="btn-primary btn-sm">Export Backup (.json)</button>
+          <label class="btn-outline btn-sm" style="cursor:pointer;">
+            Import Backup (.json)
+            <input id="importBackupFile" type="file" accept=".json,application/json" class="sr-only">
+          </label>
+        </div>
+        <div id="backupStatus" class="status-msg hidden" role="status"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/math_core.js" defer></script>
+  <script src="./js/registry.js" defer></script>
+  <script src="./js/backup.js" defer></script>
+  <script src="./js/shell.js" defer></script>
+  <script src="./js/benches/logic-gates.js" defer></script>
+  <script src="./js/benches/bitwise-register.js" defer></script>
+  <script src="./js/benches/resistor-ohm.js" defer></script>
+  <script src="./js/benches/kmap-solver.js" defer></script>
+  <script src="./js/benches/rc-rlc-bode.js" defer></script>
+  <script src="./js/benches/circuit-network.js" defer></script>
+  <script src="./js/benches/memory-struct.js" defer></script>
+  <script src="./js/benches/beam-bending.js" defer></script>
+  <script src="./js/benches/rocket-aero.js" defer></script>
+  <script src="./js/benches/custom-sandbox.js" defer></script>
+  <script src="./js/workbench_app.js" defer></script>
+  <script src="./js/analytics.js" defer></script>
+</body>
+</html>

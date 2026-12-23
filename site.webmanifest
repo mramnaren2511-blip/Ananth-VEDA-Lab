@@ -1,0 +1,28 @@
+{
+  "name": "V.E.D.A. Lab — Virtual Engineering Design & Analysis",
+  "short_name": "V.E.D.A. Lab",
+  "description": "Free offline browser labs for B.Tech ECE, EEE, CSE, Mechanical, and Aerospace engineering by Ananth E Tech.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f9",
+  "theme_color": "#123062",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "./assets/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

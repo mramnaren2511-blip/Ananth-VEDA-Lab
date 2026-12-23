@@ -1,0 +1,14 @@
+/* TEAM */
+Founder & Author: Mane Ram Naren
+Organization: Ananth E Tech
+Contact: ananthetech@gmail.com
+GitHub: https://github.com/mramnaren2511-blip
+
+/* SITE */
+Site Name: V.E.D.A. Lab — Virtual Engineering Design & Analysis
+Live URL: https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/
+Parent Platform: https://mramnaren2511-blip.github.io/Ananth-BTech-Roadmap/
+Repository: https://github.com/mramnaren2511-blip/Ananth-VEDA-Lab
+Last Update: 2026-12-23
+Language: English (en-IN)
+Standards: HTML5, CSS3, Vanilla JavaScript, Zero External Trackers

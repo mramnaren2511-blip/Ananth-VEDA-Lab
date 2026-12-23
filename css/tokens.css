@@ -1,0 +1,99 @@
+/* V.E.D.A. Lab v1: Design Tokens (Exact Parity with Ananth B.Tech Hub Normal Edition) */
+
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url('../fonts/archivo-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url('../fonts/archivo.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Commit Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/commit-mono.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  color-scheme: light;
+  --sans: 'Archivo', 'Segoe UI', Arial, sans-serif;
+  --mono: 'Commit Mono', ui-monospace, Consolas, monospace;
+
+  /* Light theme surfaces & ink */
+  --bg: #f3f6f9;
+  --surface: #ffffff;
+  --sunk: #e8eef3;
+  --ink: #0d2148;
+  --soft: #2f4361;
+  --muted: #536479;
+  --rule: #d4dde6;
+  --rule-strong: #a9b8c6;
+
+  /* Brand & semantic accents */
+  --navy: #123062;
+  --blue: #1788ff;
+  --link: #0a5fc4;
+  --mark: #ffd24a;
+  --mark-ink: #3b2a00;
+  --ok: #0b7a55;
+  --warn: #a65400;
+  --bad: #c23a0b;
+  --on-navy: #ffffff;
+
+  /* Instrument scope (dark in both themes) */
+  --code: #0b1a36;
+  --code-ink: #d5e2f3;
+  --scope-screen: #0a1630;
+  --scope-border: #1c315a;
+  --scope-label: #a9bfdf;
+
+  /* Track / branch accents */
+  --t1: #123062;
+  --t2: #1788ff;
+  --t3: #7d919f;
+  --t4: #2a9d8f;
+  --t5: #c23a0b;
+  --t6: #6d5dfc;
+
+  /* Layout & motion */
+  --gut: clamp(18px, 4.2vw, 64px);
+  --sec: clamp(48px, 6vw, 92px);
+  --r: 6px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
+
+html.dark {
+  color-scheme: dark;
+  --bg: #08122a;
+  --surface: #0f1d3a;
+  --sunk: #0b1730;
+  --ink: #e9eff8;
+  --soft: #c5d2e4;
+  --muted: #9aabc2;
+  --rule: #23365b;
+  --rule-strong: #3b5683;
+  --navy: #1d4a95;
+  --link: #6fb6ff;
+  --mark: #ffd24a;
+  --ok: #4fd1a1;
+  --warn: #ffb35c;
+  --bad: #ff8a5c;
+  --t1: #4d7fd6;
+  --t3: #9fb3c1;
+  --code: #050c1d;
+}
