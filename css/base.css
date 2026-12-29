@@ -286,7 +286,7 @@ html.dark .site-footer { background: #050d20; }
 .site-footer .nav-link:hover { background: rgba(255, 255, 255, .1); color: #fff; }
 
 /* Responsive Navigation */
-@media (max-width: 900px) {
+@media (max-width: 1120px) {
   .menu-btn { display: inline-flex; }
   .nav-links {
     display: none; position: absolute; left: 0; right: 0; top: 100%;

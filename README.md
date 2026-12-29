@@ -2,6 +2,11 @@
 
 **Virtual Engineering Design & Analysis** — a 100% free, zero-login, offline-first browser engineering workbench built with exact design parity to **Ananth B.Tech Hub (Normal Edition)**.
 
+## Live Links & Ecosystem
+- **V.E.D.A. Lab:** https://mramnaren2511-blip.github.io/Ananth-VEDA-Lab/
+- **Ananth B.Tech Hub:** https://mramnaren2511-blip.github.io/Ananth-BTech-Roadmap/
+- **Bench:** https://bench-aoi.pages.dev/
+
 ## Included Benches (10 Interactive Instruments)
 - **Level 1 — Foundations (Migrated from Hub Basic Labs):**
   1. `logic-gates` — Logic Gates & Truth Tables (7 gates, SVG schematic, live truth table)

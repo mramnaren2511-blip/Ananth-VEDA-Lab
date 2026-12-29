@@ -95,8 +95,8 @@ for (const id of BENCH_IDS) {
 }
 const lastmods = [...sitemap.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map(m => m[1]);
 assert.equal(lastmods.length, 12);
-assert.ok(lastmods.every(d => d === '2026-12-23'));
-console.log('PASS: sitemap.xml well-formed with all 12 canonical URLs and lastmod=2026-12-23');
+assert.ok(lastmods.every(d => d === '2026-12-29'));
+console.log('PASS: sitemap.xml well-formed with all 12 canonical URLs and lastmod=2026-12-29');
 
 // 4. Validate robots.txt & humans.txt
 const robots = read('robots.txt');
